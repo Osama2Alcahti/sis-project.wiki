@@ -16,3 +16,5 @@ Welcome to the documentation wiki for **Osama Alchati (210304115)** — System P
 - [[Docker-Networking]]
 - [[Testing-Strategy]]
 - [[Troubleshooting]]
+
+Status: **Submitted v1.0 (CI Green, Docker Hub Public)**
